@@ -1,0 +1,13 @@
+body {
+    background-color: #000000;
+    color: #22d4fd;
+}
+
+.nav-item a {
+    color: #22d4fd;
+}
+
+.nav-item a.active {
+    color: #ffffff !important;
+    font-weight: bold;
+}
